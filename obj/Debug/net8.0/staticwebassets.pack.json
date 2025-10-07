@@ -1,0 +1,721 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\EcommerceApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\EcommerceApp.37wmp38utz.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\css\\Style.css",
+      "PackagePath": "staticwebassets\\css\\Style.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\css\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\css\\ajax-loader.gif"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\css\\normalize.css",
+      "PackagePath": "staticwebassets\\css\\normalize.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\css\\vendor.css",
+      "PackagePath": "staticwebassets\\css\\vendor.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\048f7590-b2f5-4860-bd92-65bd74fe8cde.jpg",
+      "PackagePath": "staticwebassets\\images\\048f7590-b2f5-4860-bd92-65bd74fe8cde.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\0c0f349b-9e46-4cfe-945b-43c8118fd1bd.jpg",
+      "PackagePath": "staticwebassets\\images\\0c0f349b-9e46-4cfe-945b-43c8118fd1bd.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\0cc2a777-cd2e-4181-a5bf-9774d1c47ca5.jpeg",
+      "PackagePath": "staticwebassets\\images\\0cc2a777-cd2e-4181-a5bf-9774d1c47ca5.jpeg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\0f9d83c2-eb44-44ad-a652-c8e09620f287.png",
+      "PackagePath": "staticwebassets\\images\\0f9d83c2-eb44-44ad-a652-c8e09620f287.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\110250a8-9df7-4c98-b4b0-3249d5e80326.jpg",
+      "PackagePath": "staticwebassets\\images\\110250a8-9df7-4c98-b4b0-3249d5e80326.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\1160313b-8ab5-416b-ad17-6cde68c92c8a.jpg",
+      "PackagePath": "staticwebassets\\images\\1160313b-8ab5-416b-ad17-6cde68c92c8a.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\237ab8bb-f5f1-4103-990f-8229434f879c.jpg",
+      "PackagePath": "staticwebassets\\images\\237ab8bb-f5f1-4103-990f-8229434f879c.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\24edf264-2233-4e53-8e89-3c37b96fcf80.jpg",
+      "PackagePath": "staticwebassets\\images\\24edf264-2233-4e53-8e89-3c37b96fcf80.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\28ac231c-d3e7-4012-bf1f-c8261447b7ac.jpg",
+      "PackagePath": "staticwebassets\\images\\28ac231c-d3e7-4012-bf1f-c8261447b7ac.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\299a7439-3f2a-4a77-b7b0-76874c821bdf.jpg",
+      "PackagePath": "staticwebassets\\images\\299a7439-3f2a-4a77-b7b0-76874c821bdf.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\31dcb92d-bf23-43f2-bd97-6bb4dea32ded.jpg",
+      "PackagePath": "staticwebassets\\images\\31dcb92d-bf23-43f2-bd97-6bb4dea32ded.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\397fd7fd-dab5-4b38-affb-fdc8a7c1e249.jpg",
+      "PackagePath": "staticwebassets\\images\\397fd7fd-dab5-4b38-affb-fdc8a7c1e249.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\3f79d294-dfe4-4190-bd74-331abe868075.jpg",
+      "PackagePath": "staticwebassets\\images\\3f79d294-dfe4-4190-bd74-331abe868075.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\40fff891-4f26-4152-8676-624308e98b39.jpeg",
+      "PackagePath": "staticwebassets\\images\\40fff891-4f26-4152-8676-624308e98b39.jpeg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\4d18b01f-b0f1-4a70-b348-50cab12dcf2a.png",
+      "PackagePath": "staticwebassets\\images\\4d18b01f-b0f1-4a70-b348-50cab12dcf2a.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\58fab623-20d0-41aa-946d-a35937ae782d.jpg",
+      "PackagePath": "staticwebassets\\images\\58fab623-20d0-41aa-946d-a35937ae782d.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\6e40af84-8461-4816-ae47-3efc3c603a9f.jpg",
+      "PackagePath": "staticwebassets\\images\\6e40af84-8461-4816-ae47-3efc3c603a9f.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\822b0c41-dbe6-4a28-8756-8ccf8abc9255.jpeg",
+      "PackagePath": "staticwebassets\\images\\822b0c41-dbe6-4a28-8756-8ccf8abc9255.jpeg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\8c74ebc2-d2db-4116-b382-91c2348c3f50.jpg",
+      "PackagePath": "staticwebassets\\images\\8c74ebc2-d2db-4116-b382-91c2348c3f50.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\8ffb71ff-5cab-4613-8868-a6ae96809b36.jpg",
+      "PackagePath": "staticwebassets\\images\\8ffb71ff-5cab-4613-8868-a6ae96809b36.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\9a104881-bdd4-4cfd-ab28-ccf82019a390.jpg",
+      "PackagePath": "staticwebassets\\images\\9a104881-bdd4-4cfd-ab28-ccf82019a390.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\a3eefa85-c79e-4ef5-934e-b7c579fe9740.jpg",
+      "PackagePath": "staticwebassets\\images\\a3eefa85-c79e-4ef5-934e-b7c579fe9740.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\a5d45a49-a26d-400e-b286-6e08cff3845d.jpg",
+      "PackagePath": "staticwebassets\\images\\a5d45a49-a26d-400e-b286-6e08cff3845d.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\ac75bde1-9f45-4ed3-a3f7-cacaad18b40d.jpg",
+      "PackagePath": "staticwebassets\\images\\ac75bde1-9f45-4ed3-a3f7-cacaad18b40d.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\acacf6e1-ba5c-4aa3-b946-7d7202923269.jpg",
+      "PackagePath": "staticwebassets\\images\\acacf6e1-ba5c-4aa3-b946-7d7202923269.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\ad-bg-pattern.png",
+      "PackagePath": "staticwebassets\\images\\ad-bg-pattern.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\ad-image-1.png",
+      "PackagePath": "staticwebassets\\images\\ad-image-1.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\ad-image-2.png",
+      "PackagePath": "staticwebassets\\images\\ad-image-2.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\ad-image-3.png",
+      "PackagePath": "staticwebassets\\images\\ad-image-3.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\ad-image-4.png",
+      "PackagePath": "staticwebassets\\images\\ad-image-4.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\app-store.jpg",
+      "PackagePath": "staticwebassets\\images\\app-store.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\b00e62f6-a47d-4b5e-808b-99e07411fab8.jpg",
+      "PackagePath": "staticwebassets\\images\\b00e62f6-a47d-4b5e-808b-99e07411fab8.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\b30f325e-02d0-41db-9764-a11e1f25ec16.jpg",
+      "PackagePath": "staticwebassets\\images\\b30f325e-02d0-41db-9764-a11e1f25ec16.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\b801759b-943a-40f3-995d-bbba950dee46.jpg",
+      "PackagePath": "staticwebassets\\images\\b801759b-943a-40f3-995d-bbba950dee46.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\ba2d0b20-9f9d-4224-acd6-b79453cc008b.jpg",
+      "PackagePath": "staticwebassets\\images\\ba2d0b20-9f9d-4224-acd6-b79453cc008b.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\background-pattern.jpg",
+      "PackagePath": "staticwebassets\\images\\background-pattern.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\banner-image-1.jpg",
+      "PackagePath": "staticwebassets\\images\\banner-image-1.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\banner-image-2.jpg",
+      "PackagePath": "staticwebassets\\images\\banner-image-2.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\bg-dot-pattern.png",
+      "PackagePath": "staticwebassets\\images\\bg-dot-pattern.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\bg-leaves-img-pattern.png",
+      "PackagePath": "staticwebassets\\images\\bg-leaves-img-pattern.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\bg-leaves-pattern.png",
+      "PackagePath": "staticwebassets\\images\\bg-leaves-pattern.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\bg-light.jpg",
+      "PackagePath": "staticwebassets\\images\\bg-light.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\bg-pattern-2.png",
+      "PackagePath": "staticwebassets\\images\\bg-pattern-2.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\brandLogo.png",
+      "PackagePath": "staticwebassets\\images\\brandLogo.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\c02b04bb-b9a0-4bdd-a1a0-ce1941a21952.jpg",
+      "PackagePath": "staticwebassets\\images\\c02b04bb-b9a0-4bdd-a1a0-ce1941a21952.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\ccba3450-9b88-42af-bf2d-8bd39aadbdbb.jpg",
+      "PackagePath": "staticwebassets\\images\\ccba3450-9b88-42af-bf2d-8bd39aadbdbb.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\chocolat\\close.png",
+      "PackagePath": "staticwebassets\\images\\chocolat\\close.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\chocolat\\fullscreen-black.png",
+      "PackagePath": "staticwebassets\\images\\chocolat\\fullscreen-black.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\chocolat\\fullscreen.png",
+      "PackagePath": "staticwebassets\\images\\chocolat\\fullscreen.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\chocolat\\left.png",
+      "PackagePath": "staticwebassets\\images\\chocolat\\left.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\chocolat\\loader.gif",
+      "PackagePath": "staticwebassets\\images\\chocolat\\loader.gif"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\chocolat\\right.png",
+      "PackagePath": "staticwebassets\\images\\chocolat\\right.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\d48a58e6-1e6e-4a8d-8002-e119eb51923f.jpg",
+      "PackagePath": "staticwebassets\\images\\d48a58e6-1e6e-4a8d-8002-e119eb51923f.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\d7fd2573-5bf2-4444-a4e3-3b92da3e61ea.jpg",
+      "PackagePath": "staticwebassets\\images\\d7fd2573-5bf2-4444-a4e3-3b92da3e61ea.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\dac17cbe-a039-4a3c-b0cd-15af7c2ddde7.jpg",
+      "PackagePath": "staticwebassets\\images\\dac17cbe-a039-4a3c-b0cd-15af7c2ddde7.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\e37d98e3-352c-4282-9c79-25dce7e4074f.jpg",
+      "PackagePath": "staticwebassets\\images\\e37d98e3-352c-4282-9c79-25dce7e4074f.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\eb8569fc-d6f6-4da8-a1dd-72ec632d2f9f.jpg",
+      "PackagePath": "staticwebassets\\images\\eb8569fc-d6f6-4da8-a1dd-72ec632d2f9f.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\ec637cb4-da01-41b8-9349-18d82eaaeb50.jpg",
+      "PackagePath": "staticwebassets\\images\\ec637cb4-da01-41b8-9349-18d82eaaeb50.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\f1c9d642-9343-4c83-bd2e-93f72a2c61da.jpg",
+      "PackagePath": "staticwebassets\\images\\f1c9d642-9343-4c83-bd2e-93f72a2c61da.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\f65e7745-3e3c-4c9e-9efe-cafa3b8bf723.jpg",
+      "PackagePath": "staticwebassets\\images\\f65e7745-3e3c-4c9e-9efe-cafa3b8bf723.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\fa739b81-0574-4119-9c8d-50f6a45938c0.jpg",
+      "PackagePath": "staticwebassets\\images\\fa739b81-0574-4119-9c8d-50f6a45938c0.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\fa803ee2-9bef-4e4f-af18-74c4d18eab27.jpg",
+      "PackagePath": "staticwebassets\\images\\fa803ee2-9bef-4e4f-af18-74c4d18eab27.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\gift.svg",
+      "PackagePath": "staticwebassets\\images\\gift.svg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\google-play.jpg",
+      "PackagePath": "staticwebassets\\images\\google-play.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\icon-animal-products-drumsticks.png",
+      "PackagePath": "staticwebassets\\images\\icon-animal-products-drumsticks.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\icon-bread-baguette.png",
+      "PackagePath": "staticwebassets\\images\\icon-bread-baguette.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\icon-bread-herb-flour.png",
+      "PackagePath": "staticwebassets\\images\\icon-bread-herb-flour.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\icon-soft-drinks-bottle.png",
+      "PackagePath": "staticwebassets\\images\\icon-soft-drinks-bottle.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\icon-vegetables-broccoli.png",
+      "PackagePath": "staticwebassets\\images\\icon-vegetables-broccoli.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\icon-wine-glass-bottle.png",
+      "PackagePath": "staticwebassets\\images\\icon-wine-glass-bottle.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\phone.png",
+      "PackagePath": "staticwebassets\\images\\phone.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\post-thumb-1.jpg",
+      "PackagePath": "staticwebassets\\images\\post-thumb-1.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\post-thumb-2.jpg",
+      "PackagePath": "staticwebassets\\images\\post-thumb-2.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\post-thumb-3.jpg",
+      "PackagePath": "staticwebassets\\images\\post-thumb-3.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\product-thumb-1.png",
+      "PackagePath": "staticwebassets\\images\\product-thumb-1.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\product-thumb-11.jpg",
+      "PackagePath": "staticwebassets\\images\\product-thumb-11.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\product-thumb-12.jpg",
+      "PackagePath": "staticwebassets\\images\\product-thumb-12.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\product-thumb-13.jpg",
+      "PackagePath": "staticwebassets\\images\\product-thumb-13.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\product-thumb-14.jpg",
+      "PackagePath": "staticwebassets\\images\\product-thumb-14.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\product-thumb-2.png",
+      "PackagePath": "staticwebassets\\images\\product-thumb-2.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\reviewer-1.jpg",
+      "PackagePath": "staticwebassets\\images\\reviewer-1.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\reviewer-2.jpg",
+      "PackagePath": "staticwebassets\\images\\reviewer-2.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\reviewer-3.jpg",
+      "PackagePath": "staticwebassets\\images\\reviewer-3.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\s1.jpg",
+      "PackagePath": "staticwebassets\\images\\s1.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\s1.png",
+      "PackagePath": "staticwebassets\\images\\s1.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\singel-product-item.jpg",
+      "PackagePath": "staticwebassets\\images\\singel-product-item.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\slide-1.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-1.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\slide-2.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-2.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\slide-3.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-3.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\slide-4.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-4.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\sneakers-3699954.jpg",
+      "PackagePath": "staticwebassets\\images\\sneakers-3699954.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-avocado.png",
+      "PackagePath": "staticwebassets\\images\\thumb-avocado.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-bananas.png",
+      "PackagePath": "staticwebassets\\images\\thumb-bananas.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-biscuits.png",
+      "PackagePath": "staticwebassets\\images\\thumb-biscuits.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-cucumber.png",
+      "PackagePath": "staticwebassets\\images\\thumb-cucumber.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-herb.jpg",
+      "PackagePath": "staticwebassets\\images\\thumb-herb.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-honey.jpg",
+      "PackagePath": "staticwebassets\\images\\thumb-honey.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-junk.jpg",
+      "PackagePath": "staticwebassets\\images\\thumb-junk.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-milk.png",
+      "PackagePath": "staticwebassets\\images\\thumb-milk.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-orange-juice.png",
+      "PackagePath": "staticwebassets\\images\\thumb-orange-juice.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-raspberries.png",
+      "PackagePath": "staticwebassets\\images\\thumb-raspberries.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-tomatoes.png",
+      "PackagePath": "staticwebassets\\images\\thumb-tomatoes.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-tomatoketchup.png",
+      "PackagePath": "staticwebassets\\images\\thumb-tomatoketchup.png"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\images\\thumb-tuna.jpg",
+      "PackagePath": "staticwebassets\\images\\thumb-tuna.jpg"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\js\\jquery-1.11.0.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery-1.11.0.min.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\js\\modernizr.js",
+      "PackagePath": "staticwebassets\\js\\modernizr.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\js\\plugins.js",
+      "PackagePath": "staticwebassets\\js\\plugins.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\js\\script.js",
+      "PackagePath": "staticwebassets\\js\\script.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\Kaif\\projectTest\\EcommerceApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EcommerceApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EcommerceApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EcommerceApp.props",
+      "PackagePath": "build\\EcommerceApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EcommerceApp.props",
+      "PackagePath": "buildMultiTargeting\\EcommerceApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EcommerceApp.props",
+      "PackagePath": "buildTransitive\\EcommerceApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

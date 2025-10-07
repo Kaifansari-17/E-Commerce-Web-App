@@ -1,0 +1,72 @@
+﻿@model EcommerceApp.Models.LoginModel
+@{
+    ViewBag.Title = "Login";
+}
+
+<div class="d-flex align-items-center justify-content-center min-vh-100 bg-light">
+    <div class="card shadow-sm border-0" style="max-width: 400px; width:100%;">
+        <div class="card-body p-4">
+            <h2 class="text-center mb-3">Sign In</h2>
+            <p class="text-center text-muted mb-4">Access your account to continue shopping.</p>
+
+            @* Validation summary *@
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <form asp-action="Login" method="post" novalidate>
+                @Html.AntiForgeryToken()
+
+                <div class="mb-3">
+                    <label asp-for="Username" class="form-label"></label>
+                    <input asp-for="Username" class="form-control" autocomplete="username" />
+                    <span asp-validation-for="Username" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3 position-relative">
+                    <label asp-for="Password" class="form-label"></label>
+                    <div class="input-group">
+                        <input asp-for="Password"
+                               class="form-control"
+                               type="password"
+                               autocomplete="current-password"
+                               id="PasswordInput" />
+                        <button type="button"
+                                class="btn btn-outline-secondary"
+                                tabindex="-1"
+                                onclick="togglePassword()"
+                                aria-label="Show or hide password">
+                            <span id="pwToggleIcon" aria-hidden="true">👁️</span>
+                        </button>
+                    </div>
+                    <span asp-validation-for="Password" class="text-danger small"></span>
+                </div>
+
+                @* Optional Remember Me (include in model if you have it) *@
+               
+
+                <button type="submit" class="btn btn-primary w-100 mb-3">Login</button>
+
+                <div class="d-flex justify-content-between small">
+                    <a asp-action="ForgotPassword">Forgot password?</a>
+                    <a asp-action="Create">New user? Register</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        function togglePassword() {
+            const input = document.getElementById('PasswordInput');
+            const icon = document.getElementById('pwToggleIcon');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.textContent = '🙈';
+            } else {
+                input.type = 'password';
+                icon.textContent = '👁️';
+            }
+        }
+    </script>
+}

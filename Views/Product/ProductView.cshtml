@@ -1,0 +1,78 @@
+﻿@model EcommerceApp.Models.Product
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow-sm border-0 rounded-4 overflow-hidden">
+                <div class="row g-0">
+                    <div class="col-md-6 bg-light d-flex align-items-center justify-content-center">
+                        @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                        {
+                            <img src="@Model.ImageUrl" alt="@Model.Name" class="img-fluid p-4" style="max-height: 400px; object-fit: contain;">
+                        }
+                        else
+                        {
+                            <div class="text-muted text-center w-100 py-5">No Image Available</div>
+                        }
+                    </div>
+                    <div class="col-md-6">
+                        <div class="p-4 d-flex flex-column h-100">
+                            <h2 class="fw-bold">@Model.Name</h2>
+                            <p class="text-muted small">@Model.Description</p>
+
+                            <h4 class="text-primary mt-3">₹@Model.Price</h4>
+                            <p class="text-muted">Available Stock: @Model.StockQty units</p>
+
+                            <hr />
+
+                            <form asp-controller="Cart" asp-action="AddToCart" method="post">
+                                <input type="hidden" name="ProductID" value="@Model.ProductID" />
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-bold">Quantity</label>
+                                    <div class="input-group w-50">
+                                        <button type="button" class="btn btn-outline-secondary quantity-minus">-</button>
+                                        <input type="text" class="form-control text-center quantity-input" name="Quantity" value="1" />
+                                        <button type="button" class="btn btn-outline-secondary quantity-plus">+</button>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-success btn-lg w-100 mt-auto">
+                                    <i class="bi bi-cart-fill"></i> Add to Cart
+                                </button>
+                            </form>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4">
+                <a href="@Url.Action("ProductsByCategory", "Product")" class="btn btn-outline-primary">
+                    ← Back to Products
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.querySelectorAll('.quantity-plus').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const input = this.closest('.input-group').querySelector('.quantity-input');
+                input.value = parseInt(input.value) + 1;
+            });
+        });
+
+        document.querySelectorAll('.quantity-minus').forEach(btn => {
+            btn.addEventListener('click', function () {
+                const input = this.closest('.input-group').querySelector('.quantity-input');
+                if (parseInt(input.value) > 1) {
+                    input.value = parseInt(input.value) - 1;
+                }
+            });
+        });
+    </script>
+}

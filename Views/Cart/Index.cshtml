@@ -1,0 +1,49 @@
+﻿@model EcommerceApp.Models.ProductCart
+
+@{
+    ViewBag.Title = "Your Shopping Cart";
+}
+<h2>Your Shopping Cart</h2>
+<div class="container pt-5">
+    @if (Model.CartItems != null && Model.CartItems.Count > 0)
+    {
+        decimal GrandTotal = 0;
+
+        <div class="row">
+            @foreach (var item in Model.CartItems)
+            {
+                decimal total = item.Quantity * item.Price;
+                GrandTotal += total;
+
+                <div class="col-lg-6 mb-4">
+                    <div class="card border-0 shadow position-relative">
+                        <img src="@item.ImageUrl" alt="@item.Productname" class="card-img" style="height: 400px; object-fit: contain; border-radius: 10px;" />
+
+                        <div class="card-img-overlay d-flex flex-column justify-content-end bg-dark bg-opacity-25 text-white rounded">
+                            <h4 class="card-title">@item.Productname</h4>
+                            <p class="card-text">@item.Description</p>
+                            <p class="fw-bold">@item.Price.ToString("C")</p>
+                            <p>Quantity: @item.Quantity</p>
+                            <a asp-controller="Cart"
+                               asp-action="RemoveFromCart"
+                               asp-route-cartId="@item.CartID"
+                               class="btn btn-danger  ">
+                                Remove
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div class="text-end">
+            <h4>Grand Total: @GrandTotal.ToString("C")</h4>
+            <a href="@Url.Action("Checkout", "Order")" class="btn btn-success">Proceed to Checkout</a>
+        </div>
+    }
+    else
+    {
+        <p>Your cart is empty.</p>
+    }
+</div>
+

@@ -1,0 +1,10 @@
+﻿@model List<EcommerceApp.Models.Category>
+
+
+<h2>Categories</h2>
+<ul>
+    @foreach (var category in Model)
+    {
+        <li>@category.CategoryName</li>
+    }
+</ul>
